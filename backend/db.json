@@ -1,0 +1,67 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Sony WH-1000XM5 Headphones",
+      "category": "Electronics",
+      "emoji": "🎧",
+      "price": 24990,
+      "description": "Industry-leading noise cancellation with crystal clear hands-free calling, up to 30 hours battery life and multipoint connection.",
+      "reviews": []
+    },
+    {
+      "id": 2,
+      "name": "Nike Air Max 270",
+      "category": "Footwear",
+      "emoji": "👟",
+      "price": 10995,
+      "description": "Inspired by two icons of Air: the Air Max 180 and Air Max 93. It features Nike's biggest heel Air unit yet for unimaginable comfort.",
+      "reviews": [
+        {
+          "id": 1776076809653,
+          "author": "Manaal Fatma",
+          "title": "great for that price",
+          "comment": "raelly loved it",
+          "rating": 4,
+          "date": "2026-04-13T10:40:09.636Z"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Samsung 55\" 4K Smart TV",
+      "category": "Electronics",
+      "emoji": "📺",
+      "price": 54990,
+      "description": "Crystal 4K processor, Motion Xcelerator, and a wide viewing angle for an immersive home theatre experience.",
+      "reviews": []
+    },
+    {
+      "id": 4,
+      "name": "boAt Rockerz 450 Headphones",
+      "category": "Electronics",
+      "emoji": "🎵",
+      "price": 1499,
+      "description": "40mm dynamic drivers, 15 hours playback, soft padded ear cushions and a foldable design for everyday use.",
+      "reviews": []
+    },
+    {
+      "id": 5,
+      "name": "Levi's 511 Slim Fit Jeans",
+      "category": "Clothing",
+      "emoji": "👖",
+      "price": 2999,
+      "description": "Classic slim fit from hip to ankle. Made with a bit of stretch for all-day comfort and a modern look.",
+      "reviews": []
+    },
+    {
+      "id": 6,
+      "name": "Instant Pot Duo 7-in-1",
+      "category": "Kitchen",
+      "emoji": "🍲",
+      "price": 8499,
+      "description": "Pressure cooker, slow cooker, rice cooker, steamer, sauté pan, yogurt maker and warmer all in one.",
+      "reviews": []
+    }
+  ]
+}
